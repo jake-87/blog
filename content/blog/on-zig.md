@@ -5,6 +5,12 @@ date = 2025-10-14
 
 (From someone who has spent far too much time thinking about the designs of programming languages)
 
+# DISCLAIMER
+
+Parts of this post are now reasonably outdated. The Bun rewrite to Rust and LLM usage has changed my opinion on Zig a bit (admittely, not in the positive direction), but I'm leaving this up for posterity.
+
+# Summary
+
 This post is split up into a few sections. I would also like to preface this post with:
 1. This is a little bit of a rant. I believe it presents some very reasonable points about Zig as a language, but it's not going to be
 perfect or completely objective. It is an opinion piece, and you're free to ignore it if you want.
